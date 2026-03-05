@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  /* Define la fuente principal como Arial, o una fuente sans-serif similar si Arial no está disponible. */
+  margin: 0;
+  /* Elimina el margen predeterminado del cuerpo del documento. */
+  padding: 0;
+  /* Elimina el relleno predeterminado del cuerpo del documento. */
+  background-color: #f4f4f9;
+  /* Establece un color de fondo claro y suave para toda la página. */
+}
+
+.container {
+  max-width: 600px;
+  /* Limita el ancho máximo del contenedor a 600 píxeles, para evitar que ocupe toda la pantalla en pantallas. */
+  margin: 20px auto;
+  /* Agrega un margen de 20 píxeles alrededor del contenedor y lo centra horizontalmente. */
+  padding: 20px;
+  /* Agrega un espacio de 20 píxeles dentro del contenedor. */
+  background: #fff;
+  /* Establece un fondo blanco para el contenedor. */
+  border-radius: 8px;
+  /* Redondea los esquinas del contenedor con un radio de 8 píxeles. */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Añade una sombra suave alrededor del contenedor para darle un efecto elevado. */
+}
+
+h1 {
+  text-align: center;
+  /* Centro horizontalmente el texto de los encabezados <h1>. */
+}
+
+form {
+  display: flex;
+  /* Uso un modelo de diseño flexible para los elementos del formulario. */
+  gap: 10px;
+  /* Establece un espacio de 10 píxeles entre los elementos del formulario. */
+  margin-bottom: 20px;
+  /* Agrego un margen inferior de 20 píxeles al formulario. */
+}
+
+form input, form button {
+  padding: 10px;
+  /* Agrega un relleno interno de 10 píxeles para los campos de entrada y botones del formulario. */
+  border: 1px solid #ddd;
+  /* Aplica un borde gris claro de 1 pixel alrededor de los campos de entrada y botones. */
+  border-radius: 4px;
+  /* Redondea ligeramente los esquinas de los campos de entrada y botones. */
+}
+
+table {
+  width: 100%;
+  /* Establece que la tabla ocupe el 100% del ancho disponible. */
+  border-collapse: collapse;
+  /* Elimina los espacios entre bordes de las celdas de la tabla. */
+  margin-top: 20px;
+  /* Agrega un margen superior de 20 píxeles a la tabla. */
+}
+
+table th, table td {
+  padding: 10px;
+  /* Agrega un relleno interno de 10 píxeles a los celdas y encabezados de la tabla. */
+  border: 1px solid #ddd;
+  /* Aplica un borde gris claro de 1 pixel alrededor de cada celda de la tabla. */
+  text-align: left;
+  /* Alinea el texto dentro de las celdas a la izquierda. */
+}
+
+table th {
+  background-color: #f4f4f9;
+  /* Establece un fondo claro para los celdas de encabezado de la tabla. */
+}
+
+button {
+  cursor: pointer;
+  /* Cambia el cursor al pasar sobre un botón para indicar que es interactivo. */
+}
+
+.delete-btn {
+  color: white;
+  /* Establece el color del texto como blanco. */
+  background-color: red;
+  /* Define un fondo rojo para el botón. */
+  border: none;
+  /* Elimina el borde predeterminado del botón. */
+  padding: 5px 10px;
+  /* Agrega un relleno de 5 píxeles verticales y 10 píxeles horizontales. */
+  border-radius: 4px;
+  /* Redondea las esquinas del botón con un radio de 4 píxeles. */
+}
+.delete-btn:hover {
+  background-color: darkred;
+  /* Cambia el fondo del botón a un rojo más oscuro cuando se pasa el cursor sobre él. */
+}

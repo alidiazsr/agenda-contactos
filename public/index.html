@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Declare the language (en) and establish the document as HTML5 and establish the idioma del contenido como ingles. -->
+  <head>
+    <meta charset="UTF-8">
+    <!-- Define que todos los caracteres se codifiquen como UTF-8, que, al especificar una amplia variedad de caracteres. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Crear un viewport para que se adapte al ancho del dispositivo del usuario. -->
+    <title>Agenda de Contactos</title>
+    <!-- Define la etiqueta de la pestaña navegador en la página. -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Incluye una hoja de estilo externa llamada 'style.css' para definir el diseño y estilo visual. -->
+  </head>
+  <body>
+    <div class="container">
+      <!-- Crea un contenedor principal con la clase 'container' que agrupa el contenido de la página. -->
+      <h1>Agenda de Contactos</h1>
+      <!-- Muestra un encabezado principal que sirve como título de la página. -->
+      <form id="contact-form">
+        <!-- Inicia un formulario con el identificador único 'contact-form' para gestionar la entrada de datos. -->
+        <input type="text" id="name" placeholder="Nombre" required>
+        <!-- Crea un input de posición ('nombre') y es obligatorio ('required'), -->
+        <input type="email" id="email" placeholder="Correo Electrónico" required>
+        <!-- Crea un input para que ingrese un correo electrónico que sea un correo válido. -->
+        <input type="text" id="phone" placeholder="Teléfono" required>
+        <!-- Crea un input para ingresar un teléfono, pero no valida el formato. -->
+        <button type="submit">Agregar Contacto</button>
+        <!-- Define un botón que envía los datos del formulario cuando es presionado. -->
+      </form>
+      <div>
+        <!-- Inicia una tabla que servirá para mostrar los contactos agregados. -->
+        <table>
+          <thead>
+            <tr>
+              <!-- Define la fila del encabezado de la tabla. -->
+              <th>Nombre</th>
+              <!-- Columna para el nombre del contacto. -->
+              <th>Correo</th>
+              <!-- Columna para el correo electrónico del contacto. -->
+              <th>Teléfono</th>
+              <!-- Columna para el teléfono del contacto. -->
+              <th>Acciones</th>
+              <!-- Columna para las acciones (como eliminar o editar un contacto). -->
+            </tr>
+          </thead>
+          <tbody id="contacts-table">
+            <!-- Cuerpo de la tabla con el identificador 'contacts-table' donde se agregarán dinámicamente los contactos. -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <!-- Incluye un archivo JavaScript externo llamado 'script.js' para manejar la lógica funcional de la página. -->
+  </body>
+</html>
